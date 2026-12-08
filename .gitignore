@@ -1,0 +1,5 @@
+docker-compose.yaml
+.venv
+git@github.com:mxm-b
+.idea
+app_for_jenkins_education
